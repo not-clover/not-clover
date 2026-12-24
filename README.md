@@ -2,9 +2,9 @@
   <img src="./lotus.svg" alt="An ASCII lotus rises from a pond, blooms and sways." width="100%">
 </p>
 
-# YOUR NAME
+# ISHITA HOODA
 
-One or two lines about you.
+Hej! I am a second year AI student at Karlstad University
 
 ### In bloom
 <!-- finished things you are proud of -->
@@ -16,4 +16,4 @@ One or two lines about you.
 
 ### In the mud
 <!-- what you are still learning -->
-Things you are learning.
+Things Im are learning.
