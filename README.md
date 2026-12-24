@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <i>A lotus starts in the mud and still blooms clean. My repos work the same way: some are in full bloom while others are still in the mud.</i>
+  <i>A lotus starts in the mud and still blooms clean. My repos work the same way, some are in full bloom while others are still in the mud.</i>
 </p>
 
 <p align="center">
