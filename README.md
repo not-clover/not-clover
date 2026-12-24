@@ -8,7 +8,6 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ishita-hooda/"><img src="https://img.shields.io/badge/LinkedIn-0a2224?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="mailto:ishitahooda86@gmail.com"><img src="https://img.shields.io/badge/Email-0a2224?style=for-the-badge&logo=gmail&logoColor=ffb4d0" alt="Email"></a>
 </p>
 
 ---
@@ -74,5 +73,4 @@ AI agents that look for risky untested code in a Python repo overnight, write th
 <h3 align="center">Say hi</h3>
 
 <p align="center">
-  Got an internship, a hackathon or a CTF team in mind? Write to me on <a href="https://www.linkedin.com/in/ishita-hooda/">LinkedIn</a> or by <a href="mailto:ishitahooda86@gmail.com">email</a>.
-</p>
+  Got an internship, a hackathon or a CTF team in mind? Write to me on <a href="https://www.linkedin.com/in/ishita-hooda/">LinkedIn</a>
