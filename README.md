@@ -14,7 +14,7 @@
 
 <h3 align="center">About me</h3>
 
-Hej, I'm Ishita! A second-year AI student at Karlstad University in Sweden, and I love working with artificial intelligence and machine learning. 
+Hej, I'm Ishita! A second-year AI student at Karlstad University in Sweden. I love working with artificial intelligence and machine learning. 
 
 ---
 
