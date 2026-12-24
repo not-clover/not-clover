@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/lotus.svg" alt="An ASCII lotus rises from a pond, blooms and sways." width="100%">
+  <img src="./lotus.svg" alt="An ASCII lotus rises from a pond, blooms and sways." width="100%">
 </p>
 
 # YOUR NAME
