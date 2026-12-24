@@ -1,19 +1,47 @@
 <p align="center">
-  <img src="./lotus.svg" alt="An ASCII lotus rises from a pond, blooms and sways." width="100%">
+  <img src="./lotus.svg" alt="Welcome to Ishita Hooda's Github" width="450">
 </p>
 
-# ISHITA HOODA
+<p align="center">
+  <i>A lotus starts in the mud and still blooms clean. My repos work the same way some are in full bloom, some are still in the mud.</i>
+</p>
 
-Hej! I am a second year AI student at Karlstad University
+<!-- your links go here, for example: [LinkedIn](url) | [Email](mailto:you@example.com) -->
 
-### In bloom
-<!-- finished things you are proud of -->
-**[project](https://github.com/not-clover/project)**: what it does.
+---
 
-### In bud
+<h3 align="center">About me</h3>
+
+<!-- who you are, what you study, what you like -->
+
+---
+
+<h3 align="center">In bloom</h3>
+
+<!-- finished projects -->
+
+<h3 align="center">In bud</h3>
+
 <!-- what you are building now -->
-**project**: what it will do.
 
-### In the mud
+<h3 align="center">In the mud</h3>
+
 <!-- what you are still learning -->
-Things Im are learning.
+
+---
+
+<h3 align="center">Technologies</h3>
+
+<!-- languages and tools you use -->
+
+---
+
+<h3 align="center">Statistics</h3>
+
+<!-- GitHub stats, if you want them -->
+
+---
+
+<h3 align="center">Say hi</h3>
+
+<!-- how to reach you -->
